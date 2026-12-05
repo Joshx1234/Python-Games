@@ -1,3 +1,6 @@
 {
-    "python.createEnvironment.trigger": "off"
+    "python.createEnvironment.trigger": "off",
+    "githubPullRequests.ignoredPullRequestBranches": [
+        "master"
+    ]
 }

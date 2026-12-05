@@ -55,7 +55,7 @@ class Turtle:
 
     
 
-class More_Turtles(Turtle):
+class Turtle_Mover(Turtle):
     def __init__(self, screen, x:int, y:int):
         self.screen = screen
         self.x = x
