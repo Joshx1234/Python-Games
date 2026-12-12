@@ -94,7 +94,7 @@ white = (255, 255, 255)
 black = (0, 0, 0)
 
 screen.fill(white)
-turtle = More_Turtles(screen, screen.get_width() // 2, screen.get_height() // 2)  # Start at the center of the screen
+turtle = Turtle_Mover(screen, screen.get_width() // 2, screen.get_height() // 2)  # Start at the center of the screen
 
 # Draw a square using turtle-style commands
 

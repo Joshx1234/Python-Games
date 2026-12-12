@@ -43,7 +43,7 @@ alig.blit((cellsize[0]*2, cellsize[1]), alig1)
 alig.blit((cellsize[0]*3, cellsize[1]), alig2)
 frog_g = SpriteSheet(sheet, 5, 1, cellsize)
 frog_p = SpriteSheet(sheet, )
-fly = ss.image_at(57)
+fly = SpriteSheet.image_at(57)
 
 
 screen.blit(alig, grid[14])
